@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="160" viewBox="0 0 840 160"><defs>
+  <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#22d3ee"/>
+    <stop offset=".65" stop-color="#34d399"/><stop offset="1" stop-color="#f472b6"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .m{font-family:'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace} .s{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+  .up{animation:up .7s ease both} @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style><rect x="2" y="2" width="836" height="156" rx="16" fill="#11141c" stroke="url(#holo)" stroke-width="2.5"/>
+<g class="up">
+  <text x="28" y="36" class="m" font-size="10" font-weight="700" letter-spacing="2" fill="#22d3ee">COLLECTOR CARD</text>
+  <text x="28" y="68" class="s" font-size="22" font-weight="800" fill="#f1f3f8">bijoysahadev</text>
+  <text x="28" y="94" class="s" font-size="13" fill="#f1f3f8" fill-opacity=".85">Hi, I'm a MERN stack developer. Call me anytime a bug shows up in your</text><text x="28" y="114" class="s" font-size="13" fill="#f1f3f8" fill-opacity=".85">code, and I'll be happy to fix the problem.</text>
+  <text x="28" y="138" class="m" font-size="10" fill="#22d3ee">6 followers · 62 repositories · ★ 3 stars</text>
+  <circle cx="758" cy="80" r="58" fill="none" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="705" y="27" width="106" height="106" rx="53" fill="#151925"/>
+<text x="758" y="90" text-anchor="middle" class="m" font-size="35.333333333333336" font-weight="700" fill="#22d3ee">BI</text>
+</g></svg>
