@@ -29,6 +29,6 @@
   <text x="54" y="134" class="s" font-size="13" font-weight="600" fill="#f1f3f8">HTML</text>
   <rect x="200" y="124" width="520" height="10" rx="5" fill="#151925"/>
   <rect x="200" y="124" width="0" height="10" rx="5" fill="#e34c26">
-    <animate attributeName="width" from="0" to="135.2" dur="1.2s" begin="0.3s" fill="freeze"/>
+    <animate attributeName="width" from="0" to="130" dur="1.2s" begin="0.3s" fill="freeze"/>
   </rect>
-  <text x="812" y="134" text-anchor="end" class="m" font-size="11" fill="#8b93a7">26%</text></svg>
+  <text x="812" y="134" text-anchor="end" class="m" font-size="11" fill="#8b93a7">25%</text></svg>
