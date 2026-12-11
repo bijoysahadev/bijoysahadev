@@ -22,9 +22,9 @@
   <text x="56" y="254" class="m" font-size="9" letter-spacing="1.5" fill="#8b93a7">COMMON · 62 REPOS · SINCE 2026</text>
   <rect x="56" y="270" width="16" height="16" rx="3" fill="#f1e05a" fill-opacity=".2" stroke="#f1e05a"/><text x="64" y="282" text-anchor="middle" class="m" font-size="8" font-weight="700" fill="#f1e05a">JA</text>
   <text x="80" y="282" class="s" font-size="12" font-weight="600" fill="#f1f3f8">JavaScript</text>
-  <text x="306" y="282" text-anchor="end" class="m" font-size="10" fill="#8b93a7">40 PWR</text><rect x="56" y="296" width="16" height="16" rx="3" fill="#b39ddb" fill-opacity=".2" stroke="#b39ddb"/><text x="64" y="308" text-anchor="middle" class="m" font-size="8" font-weight="700" fill="#b39ddb">CS</text>
+  <text x="306" y="282" text-anchor="end" class="m" font-size="10" fill="#8b93a7">41 PWR</text><rect x="56" y="296" width="16" height="16" rx="3" fill="#b39ddb" fill-opacity=".2" stroke="#b39ddb"/><text x="64" y="308" text-anchor="middle" class="m" font-size="8" font-weight="700" fill="#b39ddb">CS</text>
   <text x="80" y="308" class="s" font-size="12" font-weight="600" fill="#f1f3f8">CSS</text>
-  <text x="306" y="308" text-anchor="end" class="m" font-size="10" fill="#8b93a7">35 PWR</text><rect x="56" y="322" width="16" height="16" rx="3" fill="#e34c26" fill-opacity=".2" stroke="#e34c26"/><text x="64" y="334" text-anchor="middle" class="m" font-size="8" font-weight="700" fill="#e34c26">HT</text>
+  <text x="306" y="308" text-anchor="end" class="m" font-size="10" fill="#8b93a7">34 PWR</text><rect x="56" y="322" width="16" height="16" rx="3" fill="#e34c26" fill-opacity=".2" stroke="#e34c26"/><text x="64" y="334" text-anchor="middle" class="m" font-size="8" font-weight="700" fill="#e34c26">HT</text>
   <text x="80" y="334" class="s" font-size="12" font-weight="600" fill="#f1f3f8">HTML</text>
   <text x="306" y="334" text-anchor="end" class="m" font-size="10" fill="#8b93a7">25 PWR</text>
   <clipPath id="cardClip"><rect x="36" y="28" width="290" height="344" rx="16"/></clipPath>
@@ -41,9 +41,9 @@
   <text x="388" y="230" class="m" font-size="9" letter-spacing="1.5" fill="#8b93a7">STARS</text><rect x="594" y="176" width="208" height="70" rx="10" fill="#151925" stroke="#242a38"/>
   <text x="610" y="210" class="m" font-size="22" font-weight="700" fill="#34d399">6</text>
   <text x="610" y="230" class="m" font-size="9" letter-spacing="1.5" fill="#8b93a7">FOLLOWERS</text><rect x="372" y="260" width="208" height="70" rx="10" fill="#151925" stroke="#242a38"/>
-  <text x="388" y="294" class="m" font-size="22" font-weight="700" fill="#22d3ee">480</text>
+  <text x="388" y="294" class="m" font-size="22" font-weight="700" fill="#22d3ee">481</text>
   <text x="388" y="314" class="m" font-size="9" letter-spacing="1.5" fill="#8b93a7">CONTRIBUTIONS</text><rect x="594" y="260" width="208" height="70" rx="10" fill="#151925" stroke="#242a38"/>
-  <text x="610" y="294" class="m" font-size="22" font-weight="700" fill="#34d399">31</text>
+  <text x="610" y="294" class="m" font-size="22" font-weight="700" fill="#34d399">32</text>
   <text x="610" y="314" class="m" font-size="9" letter-spacing="1.5" fill="#8b93a7">DAY STREAK</text>
 </g>
 <text x="820" y="386" text-anchor="end" class="m" font-size="9" fill="#5b6378">@bijoysahadev</text></svg>
